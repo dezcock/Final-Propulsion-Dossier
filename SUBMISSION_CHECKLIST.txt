@@ -1,0 +1,33 @@
+WEEK 4 SUBMISSION CHECKLIST
+===========================
+
+1. REPORT (upload to the portal)
+   File: Week4_Final_Propulsion_Dossier.docx (Word; the portal accepts .doc and .docx)
+
+2. DESCRIPTION FOR THE "Write description for the report" BOX (minimum 200 words, 232 words)
+   Copy the text below into the box:
+
+This final dossier brings together the four weeks of work on a small turbojet engine, using the published 74 N design point as the reference. Week 1 set out the cycle theory and the method, and found an ideal efficiency of 48.2 percent at a pressure ratio of 10. Week 2 solved the cycle station by station for the published engine, giving a net thrust of 73.74 N and a fuel use of 1.412 kg per daN per hour. Week 3 sized every component from the continuity equation, built a three-dimensional gas path, and checked each station area against it. This week the results are compared with the published values: thrust differs by 0.35 percent, fuel use by 2.65 percent, and exhaust temperature by 0.17 percent. An error budget gives a combined thrust uncertainty of about 2.6 newtons, so the published value lies inside the model's uncertainty band. An ideal, loss-free cycle shows that component losses reduce thrust by about 22 newtons. The main limitations are that no test was run, that the Mach numbers and blade counts are assumptions, and that the geometry is a concept model rather than a manufacturing drawing. The recommendations are to measure the compressor and turbine efficiencies first, then the nozzle coefficient, and to validate the model at flight conditions. A browser presentation with speaker notes accompanies the dossier, and the browser software reproduces every result.
+
+3. PRESENTATION (under ten minutes)
+   File: week4_preview.html, open it in a browser. The Presentation tab has eleven slides
+   with speaker notes giving the timing for each one. Practise to about nine minutes.
+   The brief allows slides or a recorded walkthrough; record the screen while the slides run
+   if the portal or supervisor asks for a video.
+
+4. GITHUB PROJECT URL (optional on the portal)
+   Compulsory only if the internship task is technical or software related. This package
+   contains Python code, so ask your supervisor. If it does, create a repository, upload
+   this folder, and paste the link.
+
+5. SUPPORTING FILES
+   - week3.html (software: graphs, 3D model, checks, downloads)
+   - week4_preview.html (presentation and dossier preview)
+   - cad/ (3D model: OBJ, MTL, STL, FreeCAD macro)
+   - data/ (numbers behind the results)
+   - Python scripts and run_week4.py (rebuild everything)
+
+6. CHECK BEFORE SUBMITTING
+   - The dossier opens in Word; its executive summary is on the first page.
+   - The presentation runs in under ten minutes.
+   - You can explain each calculation, figure and limitation in your own words.
